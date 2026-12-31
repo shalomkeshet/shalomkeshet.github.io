@@ -45,18 +45,13 @@ competitive programming and research.
 | Examination | Year | Result |
 |---|---|---|
 | INOI | 2027 | Qualified through both ZIO and ZCO |
-| ZIO | 2027 | 80/80 |
-| ZCO | 2027 | 116 marks |
-| ZCO | 2026 | 57 marks |
-| ZIO | 2026 | 30/80 |
-| ZCO | 2025 | 25 marks |
 
 ### Mathematics
 
 | Competition | Year | Result |
 |---|---|---|
 | AIME | 2027 | Qualified |
-| AMC 12B | 2026 | 91.5 |
+| AMC 12B | 2026 | 75 |
 | AMC 10A | 2026 | 85.5 |
 | Purple Comet! Math Meet | 2026 | 30/30; tied international first place in High School Mixed Teams |
 | NMTC | 2026 | Stage 2 participant |
