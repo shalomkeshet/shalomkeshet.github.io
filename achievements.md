@@ -15,8 +15,6 @@ research, writing and creative work.
 
 - Qualified for the Indian National Olympiad in Informatics 
   (INOI 2027) through both ZIO and ZCO.
-- Scored a perfect 80/80 in ZIO 2027.
-- Scored 116 in ZCO 2027.
 - Reached a rating of 1800 on QOJ.ac in December 2026.
 - Completed over 1,500 competitive programming problems.
 
@@ -24,7 +22,7 @@ research, writing and creative work.
 
 - Qualified for the American Invitational Mathematics 
   Examination (AIME 2027).
-- Scored 91.5 in AMC 12B 2026.
+- Scored 75 in AMC 12B 2026.
 - Scored 85.5 in AMC 10A 2026.
 - Purple Comet! Math Meet 2026:
   - Team Solvitor.
@@ -34,8 +32,7 @@ research, writing and creative work.
   - India Rank 1.
 - Participated in Stage 2 of NMTC 2026 
   (Bhaskara category).
-- Scored 33 in IOQM 2026.
-- Scored 100/100 in Class 10 half-yearly mathematics.
+- Awarded with National Certificate in IOQM 2026.
 
 ### Physics
 
@@ -68,8 +65,8 @@ research, writing and creative work.
 - Purple Comet! Math Meet 2025 — Team score of 21/30; 
   India Rank 20 out of 99 teams.
 - Iranian Combinatorics Olympiad 2025 — Team rank 166.
-- ZIO 2026 — Score of 30/80.
-- ZCO 2026 — Score of 57.
+- ZIO 2025-26 — Score of 30/80.
+- ZCO 2025-26 — Score of 57/200.
 
 ### Research
 
