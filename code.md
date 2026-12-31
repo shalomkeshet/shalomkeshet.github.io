@@ -1,77 +1,122 @@
 ---
-layout: page
-title: Code
+layout: default
+title: Programming and Software Projects
 ---
 
-GitHub: https://github.com/shalomkeshet
+# Programming and Software Projects
 
-CADS-Agri for NIEO, IIT Madras (E-21) — 2025  
-Plantopia project for (NIEO), IIT Madras (E-21) — 2024
+I enjoy using programming to solve mathematical problems, 
+explore scientific ideas and build applications.
 
-## Projects
+I primarily use C++ for competitive programming and Python 
+for mathematical computation, research and software development.
 
-### **CADS-Agri**  
-**Confidence-Based Agricultural Decision System**
+## Competitive Programming
 
-A confidence-driven agricultural decision-support demo simulating a rover-based crop monitoring workflow. The system generates a **Decision Confidence Index (DCI)** from uploaded rover scan images and produces confidence-weighted recommendations within a **Detect → Verify → Decide** pipeline, enabling explicit approval, rejection, and execution tracking.
+I've solved over 1,500 programming problems. My main interests 
+include graph algorithms, dynamic programming, combinatorics, 
+data structures and algorithm optimisation.
 
-**Core ideas:**  
-decision confidence modeling · human-in-the-loop systems · explainable recommendations · workflow state tracking
+- INOI 2027 — Qualified through both ZIO and ZCO.
+- ZIO 2027 — 80/80.
+- ZCO 2027 — 116 marks.
+- QOJ.ac — Reached a rating of 1800 in December 2026.
 
-**Key features:**  
-zone-based monitoring · DCI scoring (0–100) · recommendation lifecycle (approve / reject / execute) · timeline history · responsive dashboard
+### Programming Profiles
 
-**Tech stack (keywords):**  
-- **Frontend:** React, TypeScript, Vite, React Router, responsive CSS  
-- **Backend:** Serverless APIs (Vercel), Node.js  
-- **Data & storage:** PostgreSQL, Drizzle ORM, Vercel Blob Storage  
-- **System design:** monorepo architecture, REST APIs, confidence metrics
+- [Codeforces](https://codeforces.com/profile/shalomkeshet)
+- [CodeChef](https://www.codechef.com/users/shalomkeshet)
+- [GitHub](https://github.com/shalomkeshet)
 
-Links:  
-- Live demo: https://cads-agri-demo.vercel.app/  
-- GitHub: https://github.com/shalomkeshet/cads-agri-demo
+## Software Projects
+
+### TyPe (2026)
+
+A typing video game designed to make practising typing more 
+interactive and enjoyable.
+
+[Play TyPe](https://game-type.vercel.app/)
+
+### The Factorial Force
+
+A mathematical calculator developed collaboratively to perform 
+various mathematical calculations.
+
+[Visit the project](https://thefactorialforce.vercel.app/)
+
+### Anantavyay
+
+An experimental programming language project exploring the 
+readability of Python and the computational efficiency of C.
+
+[Visit the project](https://anantavyay.vercel.app/)
+
+### LUMEN
+
+An interactive optics simulator exploring geometrical optics, 
+reflection and parametric optical systems.
+
+### GammaGuard
+
+An experimental physics-based game exploring concepts involving 
+photons, light, mirrors and wave phenomena.
+
+## Research Code
+
+### Vertical Loop Friction
+
+Computational experiments supporting my research manuscript:
+
+*Why Stretching a Vertical Loop Barely Changes Its Friction 
+Loss: The Steiner Point of the Track.*
+
+The project explores mathematical modelling, track geometry 
+and frictional energy loss through numerical methods.
+
+[GitHub repository — loop-friction](https://github.com/shalomkeshet/loop-friction)
+
+[More about my research]({{ site.baseurl }}/research)
+
+## Open-Source Contributions
+
+### SageMath
+
+I'm interested in contributing to SageMath, an open-source 
+mathematics software system.
+
+My planned areas of contribution include:
+
+- Graph theory and graph algorithms.
+- Combinatorial algorithms.
+- Mathematical software performance.
+- Testing and documentation.
+
+I'm particularly interested in exploring ways to improve 
+the construction of immutable graphs and directed graphs.
+
+I've forked the SageMath repository and started preparing 
+my local development environment.
+
+As an initial contribution, I'm exploring existing issues 
+and learning about the project's development workflow.
+
+- [My SageMath fork](https://github.com/shalomkeshet/sage)
+- [SageMath repository](https://github.com/sagemath/sage)
+- [Issue #23694](https://github.com/sagemath/sage/issues/23694)
+
+I plan to begin active contributions in March 2027, 
+after my school board examinations.
+
+## Languages and Tools
+
+**Languages:** C++, Python, JavaScript, HTML and CSS.
+
+**Tools:** Git, GitHub, VS Code and LaTeX.
+
+**Interests:** Algorithm design, computational mathematics, 
+scientific computing, game development and open-source 
+mathematical software.
 
 ---
 
-### **The Factorial Force (𝜏𝐹!)**  
-**Combinatorics & Olympiad Toolkit**
-
-A mathematical toolkit designed to support combinatorics-focused problem solving and olympiad preparation. The project provides efficient implementations of factorial-based and combinatorial computations, with support for large numbers and structured enumeration.
-
-**Core ideas:**  
-combinatorial computation · discrete mathematics · algorithmic efficiency · reusable mathematical utilities
-
-**Supported functionality:**  
-factorials · permutations and combinations (nPr, nCr) · modular arithmetic · prime tools · subset and permutation generation · dynamic programming tables · classical sequences (Catalan, Stirling numbers) · introductory graph algorithms
-
-**Tech stack (keywords):**  
-Python · combinatorics algorithms · dynamic programming · number theory · discrete structures
-
-Links:  
-- Live app: https://thefactorialforce.vercel.app/  
-- GitHub (private): https://github.com/Syntax-Virtuoso/The_Factorial_Force
-
----
-
-### **Symbolic tools for piecewise function transformation**  
-Prototype implementations supporting conditional representations and symbolic manipulation of piecewise-defined functions, developed alongside mathematical research on unified analytic formulations.
-
-**Core ideas:**  
-symbolic computation · conditional operators · algebraic transformation
-
-**Tech stack (keywords):**  
-Python · symbolic algebra · analytic function modeling
-
----
-
-### **Exploratory models of discrete-to-continuous dynamics**  
-Experimental code investigating continuous formulations and analytic embeddings of discrete iterative processes, with emphasis on numerical experimentation and structural behavior.
-
-**Core ideas:**  
-discrete–continuous correspondence · numerical experimentation · dynamical systems
-
-**Tech stack (keywords):**  
-Python · numerical methods · computational modeling
-
-Links:  
-- GitHub (shared utilities): https://github.com/Syntax-Virtuoso/The_Factorial_Force
+*Last updated: 31 December 2026.*
