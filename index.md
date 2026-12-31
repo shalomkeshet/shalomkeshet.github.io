@@ -3,25 +3,29 @@ layout: default
 title: Home
 ---
 
-# Shalom Keshet
+# Hi, I'm Shalom!
 
-**Mathematics · Computation · Mathematical Physics**
+I'm a student from India interested in mathematics, computer
+science and physics. I enjoy solving mathematical and
+algorithmic problems, exploring new ideas and building
+things with code.
 
-Research on algebraic and analytic transformations of piecewise-defined functions, with applications to number theory and symbolic computation.
+Most of my programming is in C++ and Python. I'm currently
+preparing for INOI 2027 and working on independent research
+in mathematics and physics.
 
-Independent researcher.
+Apart from academics, I enjoy writing books, playing chess
+and learning about space exploration.
 
-## Selected focus
+This website is a place where I share my research, projects,
+competition experiences and things I find interesting.
 
-- Algebraic frameworks for transforming piecewise functions into smooth representations
-- Conditional operators and symbolic methods in analysis
-- Exploratory connections between discrete dynamics and continuous models
+## Explore
 
-## Links
-
+- [About me]({{ site.baseurl }}/about)
 - [Research]({{ site.baseurl }}/research)
-- [Math · CS · Physics]({{ site.baseurl }}/math-computing-physics)
-- [Publications & Writing]({{ site.baseurl }}/publications)
-- [Code]({{ site.baseurl }}/code)
-- [CV]({{ site.baseurl }}/curriculum-vitae/)
+- [Mathematics, CS and Physics]({{ site.baseurl }}/math-computing-physics)
+- [Projects]({{ site.baseurl }}/code)
+- [Books and Writing]({{ site.baseurl }}/publications)
+- [Curriculum Vitae]({{ site.baseurl }}/curriculum-vitae/)
 - [Contact]({{ site.baseurl }}/contact)
