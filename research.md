@@ -1,43 +1,84 @@
 ---
-layout: page
+layout: default
 title: Research
 ---
 
-## Research experience
+# Research
 
-I have worked on algebraic and analytic methods for transforming discrete and piecewise-defined mathematical structures into continuous, symbolically tractable forms. My research focuses on eliminating explicit case distinctions while preserving differentiability and enabling symbolic manipulation.
+My research interests lie at the intersection of mathematics, 
+computer science and physics. I particularly enjoy exploring 
+problems that connect analytical mathematics with computation 
+and physical models.
 
-My work has involved:
-- Algebraic and analytic transformations of piecewise-defined functions  
-- Conditional operators and symbolic computation  
-- Exploratory connections between discrete dynamical systems and continuous analytic models  
+## Mathematics
+
+### A Novel Approach to Transforming Piecewise Functions
+
+This work explores an alternative approach to representing 
+piecewise-defined functions using smooth mathematical 
+expressions.
+
+I investigate algebraic transformations, conditional operators 
+and their potential applications in mathematical analysis, 
+number theory and symbolic computation.
+
+The project grew out of my curiosity about whether functions 
+defined by separate conditions could be represented within 
+a unified mathematical framework.
+
+**Research areas:** Mathematical analysis, function 
+approximation and symbolic computation.
+
+**Manuscript status:**
+- Preprint available on viXra (2025).
+- Journal review and manuscript revision ongoing.
+
+**Preprint:** [viXra:2507.0216](https://vixra.org/abs/2507.0216)
 
 ---
 
-## Papers & preprints
+## Physics
 
-### **A Novel Approach to Transforming Piecewise Functions** (2025)  
-*Preprint: viXra:2507.0216*
+### Why Stretching a Vertical Loop Barely Changes Its 
+### Friction Loss: The Steiner Point of the Track
 
-In this work, I developed a unified algebraic and analytic framework for converting arbitrary piecewise-defined functions into single, differentiable closed-form expressions. The approach uses conditional function representations, a Kronecker-type operator, and smooth analytic transforms to remove explicit case distinctions.
+This work investigates how the geometry of a vertical loop 
+affects the energy lost by an object moving along it due 
+to friction.
 
-The framework enables symbolic manipulation of functions traditionally defined by cases and is applied to problems in number theory, symbolic transformation, and an exploratory continuous formulation related to the Collatz iteration.
+I explore why stretching the loop can have relatively little 
+effect on frictional energy loss, and how this behaviour 
+relates to the geometric properties of the track.
 
-**Status:**  
-- Preprint published July 2025  
-- Manuscript under revision for *SIURO (SIAM Undergraduate Research Online)*  
+The study combines mathematical modelling, analytical 
+mechanics and numerical experiments.
 
-**Links:**  
-- [viXra preprint](https://vixra.org/abs/2507.0216)
+**Research areas:** Classical mechanics, mathematical 
+physics, differential geometry and computational modelling.
+
+**Manuscript status:**
+- Submitted to the *American Journal of Physics* (AJP).
+- Submission date: 19 December 2026.
+- Current status: Editor Review.
+
+**Research code:** 
+[GitHub — loop-friction](https://github.com/shalomkeshet/loop-friction)
 
 ---
 
-## Ongoing & in-progress work
+## Other Research Interests
 
-### **Symbolic frameworks for conditional function representations**
-I am continuing to develop operator-based methods for representing discontinuous or case-defined functions within continuous analytic settings. This work aims to formalize a symbolic calculus for conditional expressions with applications in analysis and number theory.
+I'm interested in exploring:
 
-### **Geometrical and physical frameworks for portal-based spatial connectivity**
-*Manuscript in preparation*
+- Mathematical analysis and function approximation.
+- Number theory and combinatorics.
+- Algorithms and computational mathematics.
+- Classical mechanics and mathematical physics.
+- Connections between discrete and continuous systems.
 
-I am developing a mathematical and physical framework for modeling portal-based spatial mappings using rigid-motion isometries and graph-theoretic formalisms. The work formalizes portal pairs via geometric transformations, introduces locomotion-based portal dynamics, and characterizes invariant geometric loci arising from non-parallel portal configurations, with applications to kinematics and theoretical physics–inspired spatial models.
+I hope to continue exploring these areas through independent 
+research and collaboration.
+
+---
+
+*Research status last updated: 31 December 2026.*
