@@ -26,12 +26,12 @@ Some areas that interest me are:
 
 ### Competitions
 
-- **AMC 12B 2026** — Score: 91.5; qualified for AIME 2027.
+- **AMC 12B 2026** — Score: 75.
 - **AMC 10A 2026** — Score: 85.5.
 - **Purple Comet! Math Meet 2026** — Team Solvitor scored 
   30/30, tied for first place internationally in the High 
   School Mixed Teams category.
-- **IOQM 2026** — Score: 33.
+- **IOQM 2026** — Awarded with National Certificate.
 - **NMTC 2026** — Participated in the second stage 
   (Bhaskara category).
 - **Iranian Combinatorics Olympiad** — Participated in 
@@ -62,11 +62,7 @@ experiments and software development.
 
 | Competition | Result |
 |---|---|
-| ZIO 2027 | 80/80 |
-| ZCO 2027 | 116 marks |
 | INOI 2027 | Qualified through both ZIO and ZCO |
-| ZCO 2026 | 57 marks |
-| ZIO 2026 | 30/80 |
 
 I've solved over 1,500 competitive programming problems 
 and am currently preparing for INOI 2027.
