@@ -18,8 +18,6 @@ include graph algorithms, dynamic programming, combinatorics,
 data structures and algorithm optimisation.
 
 - INOI 2027 — Qualified through both ZIO and ZCO.
-- ZIO 2027 — 80/80.
-- ZCO 2027 — 116 marks.
 - QOJ.ac — Reached a rating of 1800 in December 2026.
 
 ### Programming Profiles
