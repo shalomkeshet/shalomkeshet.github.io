@@ -100,7 +100,7 @@ The manuscript has been submitted to the
 
 ## Currently Working On
 
-- Preparing for INOI 2027 and AIME 2027.
+- Preparing for INOI 2027.
 - Exploring advanced mathematics through independent study.
 - Continuing my mathematical and physics research.
 - Developing my understanding of algorithms and computational 
